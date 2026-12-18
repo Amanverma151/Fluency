@@ -1,0 +1,6 @@
+node_modules/
+.env
+
+# Personal data from the terminal version
+data/
+sessions/

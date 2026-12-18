@@ -1,0 +1,14 @@
+{
+  "name": "fluency",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Practice everyday English by texting with Jake, a guy from Toronto.",
+  "type": "module",
+  "scripts": {
+    "chat": "node --env-file-if-exists=.env src/chat.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "zod": "^4.6.7"
+  }
+}
